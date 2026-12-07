@@ -24,7 +24,6 @@ jobs:
           - docker.io/library/alpine:edge
           - quay.io/centos/centos:stream9
           - quay.io/centos/centos:stream10
-          - registry.fedoraproject.org/fedora:43
           - registry.fedoraproject.org/fedora:44
           - registry.fedoraproject.org/fedora:45
           - registry.fedoraproject.org/fedora:rawhide
