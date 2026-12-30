@@ -1,0 +1,15 @@
+{
+  "name": "bundled-rapidjson",
+  "enabled": true,
+  "requiresSdk": false,
+  "version": "10.0",
+  "versionSpecific": false,
+  "type": "bash",
+  "cleanup": true,
+  "skipWhen": [
+    "vmr-ci", // no packages to verify
+    "non-packaged", // no packages to verify
+    "os=fedora", // Fedora can use the system headers
+    "os=alpine" // Not sure what Alpine wants to do
+  ]
+}
